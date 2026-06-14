@@ -75,15 +75,23 @@ Extras: `.[plot]` (matplotlib), `.[app]` (Streamlit + Plotly), `.[dev]` (pytest,
 
 ## Run the pieces
 
+One launcher drives everything — `main.py`:
+
 ```bash
-# tests
-pytest
+python3 main.py              # launch the Streamlit dashboard (default)
+python3 main.py demo         # quick reliability demo in the terminal (no extra deps)
+python3 main.py test         # run the test suite
+python3 main.py notebooks    # (re)build & execute the Jupyter notebooks
+python3 main.py --help       # all commands
+```
 
-# dashboard
-streamlit run webapp/app.py
+`main.py demo` works straight from a fresh clone (it puts `src/` on the path), so
+you can try the solver before installing anything. The equivalent direct commands:
 
-# (re)build the notebooks
-python scripts/build_notebooks.py
+```bash
+streamlit run webapp/app.py            # dashboard
+pytest                                 # tests
+python scripts/build_notebooks.py      # notebooks
 ```
 
 Open the **Obsidian vault** by pointing Obsidian at the [`vault/`](vault) folder;
