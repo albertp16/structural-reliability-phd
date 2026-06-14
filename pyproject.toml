@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strel"
+version = "0.1.0"
+description = "A teaching-oriented structural reliability solver: descriptive statistics, probability models, analytical distributions, and reliability analysis (MVFOSM / FORM / Monte Carlo)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Albert Pamonag", email = "albertpamonag@gmail.com" },
+]
+keywords = [
+    "structural-reliability",
+    "civil-engineering",
+    "probability",
+    "statistics",
+    "FORM",
+    "monte-carlo",
+    "uncertainty-quantification",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Education",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.4"]
+app = ["streamlit>=1.30", "plotly>=5.0", "pandas>=1.3"]
+dev = ["pytest>=7.0", "pytest-cov", "ruff"]
+all = ["matplotlib>=3.4", "streamlit>=1.30", "plotly>=5.0", "pandas>=1.3", "pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/albertp16/structural-reliability-phd"
+Repository = "https://github.com/albertp16/structural-reliability-phd"
+Issues = "https://github.com/albertp16/structural-reliability-phd/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+strel = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

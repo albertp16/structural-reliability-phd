@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "strel: a teaching-oriented structural reliability solver"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: Albert
+    family-names: Pamonag
+    email: albertpamonag@gmail.com
+repository-code: "https://github.com/albertp16/structural-reliability-phd"
+url: "https://github.com/albertp16/structural-reliability-phd"
+abstract: >-
+  strel is an open-source Python package for structural reliability analysis and
+  for teaching probability and statistics in civil engineering. It provides
+  descriptive statistics, an event-probability algebra, analytical probability
+  distributions with a unified interface, and reliability solvers (MVFOSM, FORM
+  via Hasofer-Lind-Rackwitz-Fiessler, and Monte Carlo simulation), together with
+  Jupyter notebooks, an Obsidian knowledge vault, and a Streamlit dashboard.
+keywords:
+  - structural reliability
+  - civil engineering
+  - probability
+  - statistics
+  - FORM
+  - Monte Carlo
+  - uncertainty quantification
+license: MIT
+version: 0.1.0
+date-released: "2026-06-14"
